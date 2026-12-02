@@ -3485,8 +3485,8 @@ wheels = [
 ]
 
 [[package]]
-name = "whisperx"
-version = "3.8.7rc1"
+name = "whisperx-phoneme-tokens"
+version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "ctranslate2" },

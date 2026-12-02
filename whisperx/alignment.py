@@ -212,7 +212,6 @@ def align(
 
             clean_cdx = list(range(len(clean_char)))
 
-            logger.info("tokenizer output: %s", clean_char)
         else:
             clean_wdx = list(range(len(per_word)))
 
