@@ -6,7 +6,9 @@ version = "0.1.0"
 description = "WhisperX fork with tokenizer-based phoneme alignment."
 readme = "README.md"
 requires-python = ">=3.10, <3.14"
-license = { text = "BSD-2-Clause" }
+license = "BSD-2-Clause"
+license-files = ["LICENSE"]
+
 
 dependencies = [
     "ctranslate2>=4.5.0",
